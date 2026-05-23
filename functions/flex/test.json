@@ -1,0 +1,233 @@
+{
+    "type": "flex",
+    "altText": "โปรไฟล์ สมชาย",
+    "contents": {
+        "type": "bubble",
+        "size": "giga",
+        "direction": "ltr",
+        "header": {
+            "type": "box",
+            "paddingBottom": "5px",
+            "layout": "vertical",
+            "contents": [{
+                "type": "box",
+                "layout": "horizontal",
+                "paddingAll": "10px",
+                "borderWidth": "2px",
+                "borderColor": "#4ba3c7",
+                "cornerRadius": "5px",
+                "contents": [{
+                    "type": "box",
+                    "layout": "vertical",
+                    "flex": 1,
+                    "contents": [{
+                        "type": "image",
+                        "url": "https://firebasestorage.googleapis.com/v0/b/airsandbox-32146.appspot.com/o/drclogo_xs.png?alt=media&token=c1975469-6a0a-421a-bca2-dfbbf2b02f66",
+                        "size": "xs",
+                        "aspectRatio": "1:1"
+                    }]
+                }, {
+                    "type": "box",
+                    "layout": "vertical",
+                    "flex": 4,
+                    "spacing": "md",
+                    "contents": [{
+                        "type": "spacer"
+                    }, {
+                        "type": "text",
+                        "text": "ระบบสั่งการรับส่งข้อมูลด้านบรรเทาสาธารณภัย ทอ.",
+                        "weight": "bold",
+                        "align": "center",
+                        "wrap": true,
+                        "contents": []
+                    }, {
+                        "type": "spacer"
+                    }]
+                }]
+            }]
+        },
+        "body": {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [{
+                "type": "box",
+                "layout": "horizontal",
+                "spacing": "md",
+                "contents": [{
+                    "type": "box",
+                    "layout": "vertical",
+                    "width": "40px",
+                    "height": "40px",
+                    "backgroundColor": "#000000FF",
+                    "cornerRadius": "20px",
+                    "action": {
+                        "type": "message",
+                        "text": "อัพเดตโปรไฟล์"
+                    },
+                    "contents": [{
+                        "type": "image",
+                        "url": "undefined",
+                        "size": "xxs"
+                    }]
+                }, {
+                    "type": "box",
+                    "layout": "vertical",
+                    "contents": [{
+                        "type": "box",
+                        "layout": "horizontal",
+                        "spacing": "xs",
+                        "contents": [{
+                            "type": "box",
+                            "layout": "horizontal",
+                            "action": {
+                                "type": "postback",
+                                "label": "แก้ไขยศ",
+                                "displayText": "แก้ไขยศ",
+                                "data": "mode=viewprofile&key=rank"
+                            },
+                            "contents": [{
+                                "type": "text",
+                                "text": "สวัสดี",
+                                "wrap": true,
+                                "align": "end",
+                                "contents": []
+                            }]
+                        }, {
+                            "type": "box",
+                            "layout": "horizontal",
+                            "action": {
+                                "type": "postback",
+                                "label": "แก้ไขชื่อ",
+                                "displayText": "แก้ไขชื่อ",
+                                "data": "mode=viewprofile&key=firstName"
+                            },
+                            "contents": [{
+                                "type": "text",
+                                "text": "เฉลิม",
+                                "wrap": true,
+                                "align": "start",
+                                "contents": []
+                            }]
+                        }, {
+                            "type": "box",
+                            "layout": "horizontal",
+                            "action": {
+                                "type": "postback",
+                                "label": "แก้ไขนามสกุล",
+                                "displayText": "แก้ไขนามสกุล",
+                                "data": "mode=viewprofile&key=lastName"
+                            },
+                            "contents": [{
+                                "type": "text",
+                                "text": "ปรีดา",
+                                "wrap": true,
+                                "align": "start",
+                                "contents": []
+                            }]
+                        }, {
+                            "type": "filler"
+                        }]
+                    }, {
+                        "type": "spacer"
+                    }]
+                }]
+            }, {
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "sm",
+                "contents": [{
+                    "type": "box",
+                    "layout": "horizontal",
+                    "spacing": "md",
+                    "contents": [{
+                        "type": "box",
+                        "layout": "vertical",
+                        "flex": 1,
+                        "spacing": "md",
+                        "contents": [{
+                            "type": "filler"
+                        }, {
+                            "type": "text",
+                            "text": "หน่วย",
+                            "align": "center",
+                            "contents": []
+                        }, {
+                            "type": "filler"
+                        }]
+                    }, {
+                        "type": "box",
+                        "layout": "vertical",
+                        "flex": 3,
+                        "paddingAll": "10px",
+                        "borderWidth": "1px",
+                        "borderColor": "#003AACFF",
+                        "cornerRadius": "5px",
+                        "action": {
+                            "type": "postback",
+                            "label": "แก้ไขหน่วย",
+                            "displayText": "แก้ไขหน่วย",
+                            "data": "mode=viewprofile&key=unit"
+                        },
+                        "contents": [{
+                            "type": "text",
+                            "text": "ทสส.ทอ.",
+                            "contents": []
+                        }]
+                    }]
+                }, {
+                    "type": "box",
+                    "layout": "vertical",
+                    "spacing": "sm",
+                    "paddingAll": "10px",
+                    "contents": [{
+                        "type": "text",
+                        "text": "ประวัติภารกิจ",
+                        "margin": "md",
+                        "contents": [{
+                            "type": "span",
+                            "text": "ประวัติภารกิจ"
+                        }, {
+                            "type": "span",
+                            "text": " ยังไม่มีภารกิจ",
+                            "size": "xs"
+                        }]
+                    }]
+                }, {
+                    "type": "box",
+                    "layout": "horizontal",
+                    "spacing": "md",
+                    "contents": [{
+                        "type": "filler",
+                        "flex": 1
+                    }, {
+                        "type": "button",
+                        "action": {
+                            "type": "postback",
+                            "label": "ดูภารกิจ",
+                            "displayText": "ดูภารกิจ",
+                            "data": "mode=missionslist"
+                        },
+                        "flex": 2,
+                        "style": "secondary"
+                    }, {
+                        "type": "filler",
+                        "flex": 1
+                    }]
+                }]
+            }]
+        },
+        "footer": {
+            "type": "box",
+            "layout": "horizontal",
+            "height": "10px",
+            "backgroundColor": "#D6E5FFFF",
+            "contents": [{
+                "type": "box",
+                "layout": "vertical",
+                "contents": [{
+                    "type": "filler"
+                }]
+            }]
+        }
+    }
+}

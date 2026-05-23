@@ -1,0 +1,206 @@
+[{
+    "type": "flex",
+    "altText": "รายงาน",
+    "contents": {
+        "type": "bubble",
+        "direction": "ltr",
+        "header": {
+            "type": "box",
+            "layout": "vertical",
+            "paddingAll": "10px",
+            "backgroundColor": "#b6ffff",
+            "contents": [{
+                "type": "text",
+                "text": "รายงานของภารกิจ ช่วยน้ำท่วม อ.จัตุรัส จ.ชัยภูมิ 64",
+                "wrap": true,
+                "align": "center",
+                "contents": []
+            }]
+        },
+        "hero": {
+            "type": "image",
+            "size": "full",
+            "aspectRatio": "1:1",
+            "aspectMode": "cover",
+            "action": {
+                "type": "uri",
+                "label": "⇩"
+            }
+        },
+        "body": {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [{
+                "type": "box",
+                "layout": "vertical",
+                "spacing": "md",
+                "contents": [{
+                    "type": "box",
+                    "layout": "horizontal",
+                    "spacing": "sm",
+                    "borderWidth": "1px",
+                    "backgroundColor": "#8AE8FFCC",
+                    "borderColor": "#000000FF",
+                    "cornerRadius": "5px",
+                    "action": {
+                        "type": "uri",
+                        "label": "maps",
+                        "uri": "https://www.google.com/maps/dir/?api=1&destination=15.579368,101.89498"
+                    },
+                    "contents": [{
+                        "type": "text",
+                        "text": "📍ระเบียงไร่ ระเบียงนา",
+                        "align": "center",
+                        "wrap": true,
+                        "gravity": "center",
+                        "contents": []
+                    }]
+                }, {
+                    "type": "box",
+                    "layout": "horizontal",
+                    "spacing": "sm",
+                    "backgroundColor": "#B0F2FFCC",
+                    "cornerRadius": "5px",
+                    "contents": [{
+                        "type": "text",
+                        "text": "lat:",
+                        "size": "xs",
+                        "flex": 1,
+                        "align": "end",
+                        "gravity": "center",
+                        "contents": []
+                    }, {
+                        "type": "text",
+                        "text": "15.579368",
+                        "size": "sm",
+                        "flex": 3,
+                        "align": "start",
+                        "gravity": "center",
+                        "contents": []
+                    }, {
+                        "type": "text",
+                        "text": "lon:",
+                        "size": "xs",
+                        "flex": 1,
+                        "align": "end",
+                        "gravity": "center",
+                        "contents": []
+                    }, {
+                        "type": "text",
+                        "text": "101.89498",
+                        "size": "sm",
+                        "flex": 3,
+                        "align": "start",
+                        "gravity": "center",
+                        "contents": []
+                    }]
+                }, {
+                    "type": "box",
+                    "layout": "horizontal",
+                    "spacing": "md",
+                    "contents": [{
+                        "type": "box",
+                        "layout": "vertical",
+                        "width": "28px",
+                        "height": "28px",
+                        "cornerRadius": "14px",
+                        "contents": [{
+                            "type": "image",
+                            "url": "https://sprofile.line-scdn.net/0huX0WBiGUKncdLj0wjkFUCG1-KR0-X3NlOEplE3omcRMoTj4jYUhnFCEtJBRyGm5zMx8xRSh6dUcRPV0RA3jWQxoedEAkGWojNkthkw"
+                        }]
+                    }, {
+                        "type": "box",
+                        "layout": "horizontal",
+                        "spacing": "sm",
+                        "paddingAll": "2px",
+                        "backgroundColor": "#B4D3FFCC",
+                        "cornerRadius": "5px",
+                        "contents": [{
+                            "type": "text",
+                            "text": "น.อ.เฉลิม ปรีดา",
+                            "align": "center",
+                            "gravity": "center",
+                            "contents": []
+                        }]
+                    }]
+                }]
+            }, {
+                "type": "filler"
+            }, {
+                "type": "box",
+                "layout": "horizontal",
+                "paddingAll": "10px",
+                "spacing": "md",
+                "contents": [{
+                    "type": "button",
+                    "action": {
+                        "type": "postback",
+                        "label": "แก้ไข",
+                        "data": "mode=report&op=edit&reportId=310&missionId=28"
+                    },
+                    "height": "sm",
+                    "color": "#4ba3c7",
+                    "style": "primary"
+                }, {
+                    "type": "button",
+                    "action": {
+                        "type": "postback",
+                        "label": "ลบ",
+                        "displayText": "ลบ",
+                        "data": "mode=report&op=del&reportId=310&missionId=28"
+                    },
+                    "height": "sm",
+                    "style": "primary",
+                    "color": "#FF0000FF"
+                }]
+            }]
+        },
+        "footer": {
+            "type": "box",
+            "layout": "horizontal",
+            "spacing": "lg",
+            "height": "10px",
+            "backgroundColor": "#D6E5FFFF",
+            "contents": [{
+                "type": "button",
+                "action": {
+                    "type": "postback",
+                    "label": "แก้ไข",
+                    "data": "mode=report&op=edit&reportId=310&missionId=28"
+                },
+                "height": "sm",
+                "style": "link"
+            }, {
+                "type": "button",
+                "action": {
+                    "type": "postback",
+                    "label": "ลบ",
+                    "displayText": "ลบ",
+                    "data": "mode=report&op=del&reportId=310&missionId=28"
+                },
+                "height": "sm",
+                "style": "link",
+                "color": "#FF0000FF"
+            }]
+        }
+    }
+}, {
+    "type": "text",
+    "text": "เลือกภาพ ถ่ายภาพ หรือพิมพ์รายละเอียดและส่งเพื่อเพิ่มรายงานใหม่",
+    "altText": "เลือกภาพ ถ่ายภาพ หรือพิมพ์รายละเอียดและส่งเพิ่มรายงานใหม่",
+    "quickReply": {
+        "items": [{
+            "type": "action",
+            "action": {
+                "type": "camera",
+                "label": "ถ่ายภาพ"
+            }
+        }, {
+            "type": "action",
+            "action": {
+                "type": "cameraRoll",
+                "label": "เลือกภาพ"
+            }
+        }]
+    }
+}]

@@ -1,0 +1,9 @@
+rsync -aP --exclude node_modules /Users/chaloemphol/Projects/disaster_research/webhook administrator@10.226.78.202:/home/administrator
+rsync -aP --exclude node_modules --exclude build /Users/chaloemphol/Projects/disaster_research/drcweb administrator@10.226.78.202:/home/administrator
+
+
+queryString : "id = 127" เลือกข้อมูล id =27
+
+queryString : "id > 127 AND userId='xxxxx' ORDER BY id DESC LIMIT 0,5" เลือกข้อมูล id>127 สำหรับ userId = xxxxx พร้อมกับเรียงข้อมูล และ LIMIT
+
+queryString : "1 ORDER BY id DESC LIMIT 0,5" เลือกข้อมูลทั้งหมด พร้อมกับเรียงข้อมูล และ LIMIT

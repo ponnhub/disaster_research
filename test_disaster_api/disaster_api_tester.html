@@ -1,0 +1,656 @@
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title>disaster api tester</title>
+	<script src="javascript/jquery-1.7.1.min.js"></script>	
+	<script src="javascript/jquery-1.7.1.js"></script>
+	<script>
+	function lineGroups(mode){
+		var json;
+		if(mode == "add"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineGroups" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"add",
+					groupId:"f297a5732423543894a0",
+					groupName:"groupGang",
+					pictureUrl:"https://profile.io"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "update"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineGroups" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"update",
+					groupId:"f297a5732423543894a0",
+					groupName:"groupGang47",
+					pictureUrl:"https://profile.io"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "del"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineGroups" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"del",
+					groupId:"f297a5732423543894a0"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}		
+		else if(mode == "select"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineGroups" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"select",
+					queryString : ""
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});		
+		}
+		
+		$("#demo").html(JSON.stringify(json));
+	}
+	
+	function lineAccounts(mode){
+		var json;
+		if(mode == "add"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccounts" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"add",
+					userId:"Uccf91cb9e4e6128869336d6fb56a5338",
+					groupId:"f297a5732423543894a0",
+					displayName:"Tongashi",
+					pictureUrl:"https://profile.io",
+					rank:"น.อ.",
+					firstName:"ภูมิพัฒน์",
+					lastName : "ดวงกลาง",
+					unit : "รร.นนก."
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "update"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccounts" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"update",
+					userId:"Uccf91cb9e4e6128869336d6fb56a5339",
+					groupId:"f297a5732423543894a0",
+					displayName:"Tongashi Ronin47",
+					pictureUrl:"https://profile.io",
+					rank:"",
+					firstName:"",
+					lastName : "",
+					unit : "รร.นนก."
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "del"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccounts" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"del",
+					userId:"U7b67df123dbda3dd1d5e602d5f0439c9"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}		
+		else if(mode == "select"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccounts" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"select",
+					queryString : ""
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});		
+		}
+		
+		$("#demo").html(JSON.stringify(json));
+	}
+
+	function lineAccountsInGroups(mode){
+		var json;
+		if(mode == "add"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInGroups" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"add",
+					userId:"Uccf91cb9e4e6128869336d6fb56a5339",
+					groupId:"f297a5732423543894a0"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "update"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInGroups" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"update",
+					id:1,
+					userId:"Uccf91cb9e4e6128869336d6fb56a5339",
+					groupId:"f297a5732423543894a0"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "del"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInGroups" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"del",
+					id:"1"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}		
+		else if(mode == "select"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInGroups" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"select",
+					queryString : ""
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});		
+		}
+		
+		$("#demo").html(JSON.stringify(json));
+	}
+	
+	function lineMissions(mode){
+		var json;
+		if(mode == "add"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineMissions" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"add",
+					missionName:"มหาอุทกภัยปี 2554",//"ช่วยน้ำท่วม อ.จัตุรัส จ.ชัยภูมิ 64",
+					status:"1"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "update"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineMissions" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"update",
+					missionId:26,
+					missionName:"ช่วยน้ำท่วม จ.ชัยภูมิ (ครั้งที่ 2)",
+					status:"1"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "del"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineMissions" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"del",
+					missionId:"2"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}		
+		else if(mode == "select"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineMissions" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"select",
+					queryString : ""
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});		
+		}
+		
+		$("#demo").html(JSON.stringify(json));
+	}
+
+	function lineAccountsInMission(mode){
+		var json;
+		if(mode == "add"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInMission" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"add",
+					userId:"U6007a08241a2fab148a6f743e0434d97",
+					missionId:"31"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "update"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInMission" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"update",
+					id:27,
+					userId:"U6007a08241a2fab148a6f743e0434d97",
+					missionId:"30"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "del"){
+			let id = 22-8
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInMission" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"del",
+					id: "31" //19
+ 				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}		
+		else if(mode == "select"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInMission" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"select",
+					queryString : ""
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});		
+		}
+		
+		$("#demo").html(JSON.stringify(json));
+	}	
+	
+	function lineReport(mode){
+		var json;
+		if(mode == "add"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineReport" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"add",
+					userId:"Uccf91cb9e4e6128869336d6fb56a5339",
+					missionId:"2",
+					name: "name",
+					lat: 0,
+					lon: 0,
+					content:"png string base 64 here...",
+					contentType:"png"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "update"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineReport" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"update",
+					id:1,
+					userId:"Uccf91cb9e4e6128869336d6fb56a5339",
+					missionId:"2",
+					name: "name",
+					lat: 0,
+					lon: 0,
+					content:"mp4 string base 64 here...",
+					contentType:"mp4"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "del"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineReport" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"del",
+					id:"289"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}		
+		else if(mode == "select"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/lineReport" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"select",
+					queryString : "id=242"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});		
+		}
+		
+		$("#demo").html(JSON.stringify(json));
+	}	
+
+	function linePosition(mode){
+		var json;
+		if(mode == "add"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/linePosition" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"add",
+					userId:"Uccf91cb9e4e6128869336d6fb56a5339",
+					missionId:"1",
+					lon:102,
+					lat:15
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "update"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/linePosition" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"update",
+					id:1,
+					userId:"Uccf91cb9e4e6128869336d6fb56a5339",
+					missionId:"1",
+					lon:102.4,
+					lat:15.6
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}
+		else if(mode == "del"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/linePosition" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"del",
+					id:"1"
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});
+		}		
+		else if(mode == "select"){
+			$.ajax({
+				url:"https://disasterrelief.upthehill-tothe.top/disaster/models/linePosition" ,
+				type:"POST",
+				data:{
+					user:"admin",
+					pass:"21232f297a57a5a743894a0e4a801fc3",
+					mode:"select",
+					queryString : ""
+				},
+				success: function(result) 
+				{
+					json = result;
+				},
+				error: function(xhr) {},
+				async:false
+			});		
+		}
+		
+		$("#demo").html(JSON.stringify(json));
+	}	
+	</script>
+  </head>
+  <body>
+  	1.https://disasterrelief.upthehill-tothe.top/disaster/models/lineGroups
+	<br>
+	<input type="button" value="Add" onclick="lineGroups('add')"> 
+	<input type="button" value="Update" onclick="lineGroups('update')"> 
+	<input type="button" value="select" onclick="lineGroups('select')"> 
+	<input type="button" value="Del" onclick="lineGroups('del')"> 
+	<br>
+	2.https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccounts
+	<br>
+	<input type="button" value="Add" onclick="lineAccounts('add')"> 
+	<input type="button" value="Update" onclick="lineAccounts('update')"> 
+	<input type="button" value="select" onclick="lineAccounts('select')"> 
+	<input type="button" value="Del" onclick="lineAccounts('del')"> 
+	<br>
+	3.https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInGroups
+	<br>
+	<input type="button" value="Add" onclick="lineAccountsInGroups('add')"> 
+	<input type="button" value="Update" onclick="lineAccountsInGroups('update')"> 
+	<input type="button" value="select" onclick="lineAccountsInGroups('select')"> 
+	<input type="button" value="Del" onclick="lineAccountsInGroups('del')"> 
+	<br>
+	4.https://disasterrelief.upthehill-tothe.top/disaster/models/lineMissions
+	<br>
+	<input type="button" value="Add" onclick="lineMissions('add')"> 
+	<input type="button" value="Update" onclick="lineMissions('update')"> 
+	<input type="button" value="select" onclick="lineMissions('select')"> 
+	<input type="button" value="Del" onclick="lineMissions('del')"> 
+	<br>
+	5.https://disasterrelief.upthehill-tothe.top/disaster/models/lineAccountsInMission
+	<br>
+	<input type="button" value="Add" onclick="lineAccountsInMission('add')"> 
+	<input type="button" value="Update" onclick="lineAccountsInMission('update')"> 
+	<input type="button" value="select" onclick="lineAccountsInMission('select')"> 
+	<input type="button" value="Del" onclick="lineAccountsInMission('del')"> 
+	<br>
+	6.https://disasterrelief.upthehill-tothe.top/disaster/models/lineReport
+	<br>
+	<input type="button" value="Add" onclick="lineReport('add')"> 
+	<input type="button" value="Update" onclick="lineReport('update')"> 
+	<input type="button" value="select" onclick="lineReport('select')"> 
+	<input type="button" value="Del" onclick="lineReport('del')"> 
+	<br>
+	7.https://disasterrelief.upthehill-tothe.top/disaster/models/linePosition
+	<br>
+	<input type="button" value="Add" onclick="linePosition('add')"> 
+	<input type="button" value="Update" onclick="linePosition('update')"> 
+	<input type="button" value="select" onclick="linePosition('select')"> 
+	<input type="button" value="Del" onclick="linePosition('del')"> 
+	<br><br><br><br>
+	<b><u>Result</u></b> <BR>
+	<div id="demo"></div>
+  </body>
+</html>
